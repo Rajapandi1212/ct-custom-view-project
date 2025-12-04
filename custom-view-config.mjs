@@ -10,8 +10,8 @@ const config = {
       initialProjectKey: 'tk-pcgi',
     },
     production: {
-      customViewId: 'TODO',
-      url: 'https://my-custom-view.com',
+      customViewId: 'cmirbyllj0013xb01876f96bm',
+      url: 'https://ct-custom-view-project.vercel.app',
     },
   },
   oAuthScopes: {
