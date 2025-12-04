@@ -1,0 +1,10 @@
+query FetchProductById($id: String) {
+  product(id: $id) {
+    id
+    skus
+    version
+    masterData {
+      hasStagedChanges
+    }
+  }
+}

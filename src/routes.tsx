@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import Channels from './components/channels';
+import Poc from './components/poc';
 
 type ApplicationRoutesProps = {
   children?: ReactNode;
@@ -16,7 +16,7 @@ const ApplicationRoutes = (_props: ApplicationRoutesProps) => {
    * is redundant and not strictly necessary.
    */
 
-  return <Channels />;
+  return <Poc />;
 };
 ApplicationRoutes.displayName = 'ApplicationRoutes';
 

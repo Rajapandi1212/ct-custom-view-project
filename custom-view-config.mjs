@@ -8,6 +8,7 @@ const config = {
   env: {
     development: {
       initialProjectKey: 'tk-pcgi',
+      hostUriPath: '/<projectKey>/products/5ac13076-f554-44bc-be73-4def727b382d',
     },
     production: {
       customViewId: 'cmirbyllj0013xb01876f96bm',
