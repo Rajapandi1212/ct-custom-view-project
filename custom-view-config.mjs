@@ -16,7 +16,7 @@ const config = {
     },
   },
   oAuthScopes: {
-    view: ['view_products'],
+    view: ['view_products','view_orders'],
     manage: ['manage_products'],
   },
   type: 'CustomPanel',

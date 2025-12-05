@@ -1,0 +1,9 @@
+#import "./fragment-cart-with-line-items.ctp.graphql"
+
+query FetchCarts($where: String!, $limit: Int, $offset: Int) {
+  carts(where: $where, limit: $limit, offset: $offset) {
+    results {
+      ...CartWithLineItems
+    }
+  }
+}

@@ -1,0 +1,33 @@
+fragment CartWithLineItems on Cart {
+  id
+  version
+  customerId
+  customerEmail
+  anonymousId
+  lineItems {
+    id
+    productId
+    name(locale: "en")
+    variant {
+      sku
+      key
+      id
+    }
+    quantity
+    price {
+      value {
+        ... on BaseMoney {
+          centAmount
+          currencyCode
+        }
+      }
+    }
+  }
+  totalPrice {
+    centAmount
+    currencyCode
+  }
+  cartState
+  createdAt
+  lastModifiedAt
+}
